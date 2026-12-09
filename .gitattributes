@@ -1,0 +1,2 @@
+app/*.py linguist-language=Python
+sql.projects.sql linguist-language=SQL
